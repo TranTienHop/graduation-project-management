@@ -1,0 +1,16 @@
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\bin\Debug\net10.0\QLDA.Data.deps.json
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\bin\Debug\net10.0\QLDA.Data.dll
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\bin\Debug\net10.0\QLDA.Data.pdb
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\QLDA.Data.csproj.AssemblyReference.cache
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\QLDA.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\QLDA.Data.AssemblyInfoInputs.cache
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\QLDA.Data.AssemblyInfo.cs
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\QLDA.Data.csproj.CoreCompileInputs.cache
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\QLDA.Data.dll
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\refint\QLDA.Data.dll
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\QLDA.Data.pdb
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\ref\QLDA.Data.dll
+C:\RTemp\claude\b281c43695b3f661\af0d9ca5-eeb7-4190-91d3-a459877de718\scratchpad\render\out\QLDA.Data.deps.json
+C:\RTemp\claude\b281c43695b3f661\af0d9ca5-eeb7-4190-91d3-a459877de718\scratchpad\render\out\QLDA.Data.dll
+C:\RTemp\claude\b281c43695b3f661\af0d9ca5-eeb7-4190-91d3-a459877de718\scratchpad\render\out\QLDA.Data.pdb
+C:\Users\Tien Hop\Desktop\QLDA\src\QLDA\QLDA.Data\obj\Debug\net10.0\QLDA.Data.csproj.Up2Date

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QLDA.Data/QLDA.Data.csproj" />
+  <Project Path="QLDA.WinForms/QLDA.WinForms.csproj" />
+</Solution>
